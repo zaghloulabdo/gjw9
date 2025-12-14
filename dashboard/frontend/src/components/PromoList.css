@@ -1,0 +1,142 @@
+.promo-list-container {
+  margin-top: 2rem;
+}
+
+.promo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.promo-card {
+  background: #f9f9f9;
+  padding: 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  border: 2px solid transparent;
+}
+
+.promo-card:hover {
+  background: #f0f0f0;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.promo-card.selected {
+  border-color: #667eea;
+  background: #e8eaf6;
+}
+
+.promo-card h4 {
+  margin-bottom: 1rem;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.promo-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.promo-stats .working {
+  color: #11998e;
+}
+
+.promo-stats .unemployed {
+  color: #f5576c;
+}
+
+.promo-details {
+  background: #f9f9f9;
+  padding: 2rem;
+  border-radius: 8px;
+  margin-top: 2rem;
+}
+
+.promo-details h3 {
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.details-count {
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+.students-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.student-item {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.student-name {
+  font-weight: 600;
+  color: #333;
+  flex: 1;
+}
+
+.student-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex: 2;
+  margin: 0 1rem;
+}
+
+.status {
+  font-size: 0.9rem;
+}
+
+.status.working {
+  color: #11998e;
+}
+
+.status.unemployed {
+  color: #f5576c;
+}
+
+.status.unknown {
+  color: #999;
+}
+
+.company {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.linkedin-link {
+  color: #0077b5;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.linkedin-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .student-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .student-info {
+    margin: 0;
+    width: 100%;
+  }
+}
+
